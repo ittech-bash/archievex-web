@@ -4,16 +4,8 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import Link from 'next/link';
 import { useState } from 'react';
-import Container from './Container';
-
-const navItems = [
-  { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'Industries', href: '#industries' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
-];
+import { navigation } from '@/config/navigation';
+import Container from '@/components/layout/Container';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -35,7 +27,7 @@ export default function Navbar() {
           </Link>
 
           <div className="hidden items-center gap-7 lg:flex">
-            {navItems.map((item) => (
+            {navigation.map((item) => (
               <Link
                 key={item.label}
                 href={item.href}
@@ -48,7 +40,7 @@ export default function Navbar() {
             ))}
 
             <Link
-              href="#contact"
+              href="/contact"
               className="inline-flex items-center rounded-full bg-[#2563EB] px-5 py-2.5 text-sm font-semibold text-[#F8FAFC] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617]"
             >
               Get Started
@@ -78,7 +70,7 @@ export default function Navbar() {
               className="overflow-hidden lg:hidden"
             >
               <div className="mt-4 flex flex-col gap-2 rounded-2xl border border-[#F8FAFC]/10 bg-[#0F172A]/95 p-4 shadow-2xl shadow-black/20">
-                {navItems.map((item) => (
+                {navigation.map((item) => (
                   <Link
                     key={item.label}
                     href={item.href}
@@ -90,7 +82,7 @@ export default function Navbar() {
                 ))}
 
                 <Link
-                  href="#contact"
+                  href="/contact"
                   onClick={() => setIsMenuOpen(false)}
                   className="mt-2 inline-flex items-center justify-center rounded-full bg-[#2563EB] px-4 py-2.5 text-sm font-semibold text-[#F8FAFC] transition-all duration-300 hover:bg-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
                 >

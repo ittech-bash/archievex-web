@@ -1,11 +1,6 @@
 import Link from 'next/link';
-import Container from './Container';
-
-const footerLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Contact', href: '#contact' },
-];
+import { navigation } from '@/config/navigation';
+import Container from '@/components/layout/Container';
 
 export default function Footer() {
   return (
@@ -16,7 +11,7 @@ export default function Footer() {
         </p>
 
         <div className="flex flex-wrap items-center gap-4 text-sm text-[#94A3B8]">
-          {footerLinks.map((link) => (
+          {navigation.map((link) => (
             <Link
               key={link.label}
               href={link.href}

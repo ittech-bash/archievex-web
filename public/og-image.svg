@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Archievex</title>
+  <desc id="desc">Trusted Digital Business Assistant for Corporate Services and Digital Transformation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="40" fill="url(#bg)" />
+  <rect x="76" y="76" width="1048" height="478" rx="32" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <circle cx="180" cy="180" r="34" fill="url(#accent)" />
+  <text x="240" y="195" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">ARCHIEVEX</text>
+  <text x="180" y="292" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="600">Trusted Digital Business Assistant</text>
+  <text x="180" y="356" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="28">Corporate Services • Accounting • HR • IT • Business Consultancy</text>
+  <text x="180" y="410" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="28">Digital Transformation • Smarter Business Operations</text>
+  <rect x="180" y="468" width="220" height="54" rx="27" fill="url(#accent)" />
+  <text x="228" y="504" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Learn More</text>
+</svg>

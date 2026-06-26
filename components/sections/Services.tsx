@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 import {
   BriefcaseBusiness,
   Building2,
@@ -10,6 +11,7 @@ import {
   Users,
 } from 'lucide-react';
 import Container from '@/components/layout/Container';
+import SectionHeading from '@/components/ui/SectionHeading';
 
 const services = [
   {
@@ -52,20 +54,13 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="bg-[#020617] py-20 sm:py-24 lg:py-32">
+    <section id="services" className="bg-[#020617] py-20 sm:py-24 lg:py-32">
       <Container>
-        <div className="mx-auto max-w-3xl text-center lg:text-left">
-          <div className="mb-6 inline-flex items-center rounded-full border border-[#2563EB]/20 bg-[#2563EB]/10 px-4 py-2 text-sm font-medium text-[#F8FAFC]">
-            <span className="mr-2 h-2.5 w-2.5 rounded-full bg-[#2563EB]" />
-            Our Professional Services
-          </div>
-          <h2 className="text-3xl font-semibold tracking-tight text-[#F8FAFC] sm:text-4xl lg:text-5xl">
-            Everything your business needs under one trusted digital partner.
-          </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-[#94A3B8] lg:mx-0">
-            From compliance and finance to recruitment, technology, and growth strategy, we deliver the support businesses need to scale confidently.
-          </p>
-        </div>
+        <SectionHeading
+          eyebrow="Our Professional Services"
+          title="Everything your business needs under one trusted digital partner."
+          description="From compliance and finance to recruitment, technology, and growth strategy, we deliver the support businesses need to scale confidently."
+        />
 
         <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {services.map((service, index) => {
@@ -92,6 +87,12 @@ export default function Services() {
                   <p className="mt-3 text-sm leading-7 text-[#94A3B8]">
                     {service.description}
                   </p>
+                  <Link
+                    href="/services"
+                    className="mt-6 inline-flex items-center text-sm font-semibold text-[#2563EB] transition-colors duration-300 hover:text-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617]"
+                  >
+                    Learn More
+                  </Link>
                 </div>
               </motion.article>
             );
